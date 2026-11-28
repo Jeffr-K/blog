@@ -367,23 +367,5 @@
     "source": "우아한기술블로그",
     "sourceId": "woowahan",
     "sourceColor": "#f04452"
-  },
-  {
-    "id": "kakao-tech:https://tech.kakao.com/posts/832",
-    "title": "곧, if(kakao)26의 이야기가 시작됩니다.",
-    "url": "https://tech.kakao.com/posts/832",
-    "date": "2026-08-30T15:00:00.000Z",
-    "source": "Kakao Tech",
-    "sourceId": "kakao-tech",
-    "sourceColor": "#f9e000"
-  },
-  {
-    "id": "kakao-tech:https://tech.kakao.com/posts/831",
-    "title": "같은 장애를 두 번 겪지 않기 위해, 배포 전에 리뷰합니다 — KRIS 개발기",
-    "url": "https://tech.kakao.com/posts/831",
-    "date": "2026-08-30T15:00:00.000Z",
-    "source": "Kakao Tech",
-    "sourceId": "kakao-tech",
-    "sourceColor": "#f9e000"
   }
 ]
