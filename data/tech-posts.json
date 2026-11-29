@@ -358,14 +358,5 @@
     "source": "LINE Engineering",
     "sourceId": "line",
     "sourceColor": "#00b300"
-  },
-  {
-    "id": "woowahan:https://techblog.woowahan.com/27381",
-    "title": "AI가 분석한 리서치 결과, 어떻게 만들고 전달할까요?",
-    "url": "https://techblog.woowahan.com/27381/",
-    "date": "2026-08-31T07:02:12.000Z",
-    "source": "우아한기술블로그",
-    "sourceId": "woowahan",
-    "sourceColor": "#f04452"
   }
 ]
