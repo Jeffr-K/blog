@@ -385,14 +385,5 @@
     "source": "Kakao Tech",
     "sourceId": "kakao-tech",
     "sourceColor": "#f9e000"
-  },
-  {
-    "id": "line:https://techblog.lycorp.co.jp/ko/building-sre-observer-for-alert-root-cause-analysis",
-    "title": "장애 Alert의 원인을 스스로 찾다: SRE Observer 개발기",
-    "url": "https://techblog.lycorp.co.jp/ko/building-sre-observer-for-alert-root-cause-analysis",
-    "date": "2026-09-04T01:50:00.000Z",
-    "source": "LINE Engineering",
-    "sourceId": "line",
-    "sourceColor": "#00b300"
   }
 ]
