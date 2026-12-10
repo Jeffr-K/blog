@@ -1,5 +1,14 @@
 [
   {
+    "id": "kakao-tech:https://tech.kakao.com/posts/852",
+    "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
+    "url": "https://tech.kakao.com/posts/852",
+    "date": "2026-12-08T15:00:00.000Z",
+    "source": "Kakao Tech",
+    "sourceId": "kakao-tech",
+    "sourceColor": "#f9e000"
+  },
+  {
     "id": "kakao-tech:https://tech.kakao.com/posts/851",
     "title": "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기",
     "url": "https://tech.kakao.com/posts/851",
@@ -376,14 +385,5 @@
     "source": "NHN Cloud",
     "sourceId": "nhn",
     "sourceColor": "#00a0e8"
-  },
-  {
-    "id": "line:https://techblog.lycorp.co.jp/ko/tech-verse-2026-ai-driven-development-review",
-    "title": "AI를 전제로 다시 설계하다, Tech-Verse 2026 참관기",
-    "url": "https://techblog.lycorp.co.jp/ko/tech-verse-2026-ai-driven-development-review",
-    "date": "2026-09-11T01:50:00.000Z",
-    "source": "LINE Engineering",
-    "sourceId": "line",
-    "sourceColor": "#00b300"
   }
 ]
