@@ -394,14 +394,5 @@
     "source": "Kakao Tech",
     "sourceId": "kakao-tech",
     "sourceColor": "#f9e000"
-  },
-  {
-    "id": "nhn:https://meetup.nhncloud.com/posts/422",
-    "title": "AI 번역의 시대1: 세태(世態)",
-    "url": "https://meetup.nhncloud.com/posts/422",
-    "date": "2026-09-14T01:40:45.000Z",
-    "source": "NHN Cloud",
-    "sourceId": "nhn",
-    "sourceColor": "#00a0e8"
   }
 ]
