@@ -1,5 +1,23 @@
 [
   {
+    "id": "kakao-tech:https://tech.kakao.com/posts/855",
+    "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+    "url": "https://tech.kakao.com/posts/855",
+    "date": "2026-12-14T15:00:00.000Z",
+    "source": "Kakao Tech",
+    "sourceId": "kakao-tech",
+    "sourceColor": "#f9e000"
+  },
+  {
+    "id": "kakao-tech:https://tech.kakao.com/posts/854",
+    "title": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+    "url": "https://tech.kakao.com/posts/854",
+    "date": "2026-12-14T15:00:00.000Z",
+    "source": "Kakao Tech",
+    "sourceId": "kakao-tech",
+    "sourceColor": "#f9e000"
+  },
+  {
     "id": "daangn:https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489?source=rss----4505f82a2dbd---4",
     "title": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy →…",
     "url": "https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489?source=rss----4505f82a2dbd---4",
