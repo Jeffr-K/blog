@@ -421,14 +421,5 @@
     "source": "NHN Cloud",
     "sourceId": "nhn",
     "sourceColor": "#00a0e8"
-  },
-  {
-    "id": "kakao-tech:https://tech.kakao.com/posts/837",
-    "title": "개인화 추천을 위한 랭킹 모델 개발기",
-    "url": "https://tech.kakao.com/posts/837",
-    "date": "2026-09-22T15:00:00.000Z",
-    "source": "Kakao Tech",
-    "sourceId": "kakao-tech",
-    "sourceColor": "#f9e000"
   }
 ]
