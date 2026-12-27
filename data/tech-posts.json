@@ -475,14 +475,5 @@
     "source": "당근 Tech",
     "sourceId": "daangn",
     "sourceColor": "#ff6f0f"
-  },
-  {
-    "id": "nhn:https://meetup.nhncloud.com/posts/423",
-    "title": "나는 하네스 깎는 노인이 되었다 시리즈 1: 은총알은 없다",
-    "url": "https://meetup.nhncloud.com/posts/423",
-    "date": "2026-09-27T23:07:37.000Z",
-    "source": "NHN Cloud",
-    "sourceId": "nhn",
-    "sourceColor": "#00a0e8"
   }
 ]
