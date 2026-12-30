@@ -1,5 +1,23 @@
 [
   {
+    "id": "daangn:https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c?source=rss----4505f82a2dbd---4",
+    "title": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+    "url": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c?source=rss----4505f82a2dbd---4",
+    "date": "2026-12-30T09:25:01.000Z",
+    "source": "당근 Tech",
+    "sourceId": "daangn",
+    "sourceColor": "#ff6f0f"
+  },
+  {
+    "id": "daangn:https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752?source=rss----4505f82a2dbd---4",
+    "title": "잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기",
+    "url": "https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752?source=rss----4505f82a2dbd---4",
+    "date": "2026-12-30T09:24:20.000Z",
+    "source": "당근 Tech",
+    "sourceId": "daangn",
+    "sourceColor": "#ff6f0f"
+  },
+  {
     "id": "line:https://techblog.lycorp.co.jp/ko/medallion-qa-test-data",
     "title": "Medallion 아키텍처로 QA 데이터 파이프라인 만들기: 알림과 대시보드로 살펴보는 데이터 재사용",
     "url": "https://techblog.lycorp.co.jp/ko/medallion-qa-test-data",
