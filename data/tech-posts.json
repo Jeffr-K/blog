@@ -484,14 +484,5 @@
     "source": "LINE Engineering",
     "sourceId": "line",
     "sourceColor": "#00b300"
-  },
-  {
-    "id": "kakao-tech:https://tech.kakao.com/posts/838",
-    "title": "데이터 분석 에이전트를 만들며 배운 컨텍스트 설계",
-    "url": "https://tech.kakao.com/posts/838",
-    "date": "2026-10-01T15:00:00.000Z",
-    "source": "Kakao Tech",
-    "sourceId": "kakao-tech",
-    "sourceColor": "#f9e000"
   }
 ]
