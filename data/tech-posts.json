@@ -1,5 +1,14 @@
 [
   {
+    "id": "line:https://techblog.lycorp.co.jp/ko/medallion-qa-test-data",
+    "title": "Medallion 아키텍처로 QA 데이터 파이프라인 만들기: 알림과 대시보드로 살펴보는 데이터 재사용",
+    "url": "https://techblog.lycorp.co.jp/ko/medallion-qa-test-data",
+    "date": "2026-12-30T02:00:00.000Z",
+    "source": "LINE Engineering",
+    "sourceId": "line",
+    "sourceColor": "#00b300"
+  },
+  {
     "id": "daangn:https://medium.com/daangn/how-we-monitor-and-optimize-50-000-spark-applications-a-day-8d8cce79f2e7?source=rss----4505f82a2dbd---4",
     "title": "How We Monitor and Optimize 50,000 Spark Applications a Day",
     "url": "https://medium.com/daangn/how-we-monitor-and-optimize-50-000-spark-applications-a-day-8d8cce79f2e7?source=rss----4505f82a2dbd---4",
