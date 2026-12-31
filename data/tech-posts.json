@@ -475,14 +475,5 @@
     "source": "당근 Tech",
     "sourceId": "daangn",
     "sourceColor": "#ff6f0f"
-  },
-  {
-    "id": "line:https://techblog.lycorp.co.jp/ko/a2a-conversational-bi-app",
-    "title": "LLM이 만든 SQL을 믿고 실행하기까지: A2A 기반의 대화형 BI 애플리케이션 개발기",
-    "url": "https://techblog.lycorp.co.jp/ko/a2a-conversational-bi-app",
-    "date": "2026-10-02T02:00:00.000Z",
-    "source": "LINE Engineering",
-    "sourceId": "line",
-    "sourceColor": "#00b300"
   }
 ]
